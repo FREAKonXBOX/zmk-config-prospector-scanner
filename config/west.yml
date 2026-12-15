@@ -4,6 +4,12 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: prospector
       url-base: https://github.com/FREAKonXBOX
+      - name: halfdane
+      url-base: https://github.com/halfdane
+    - name: ssbb
+      url-base: https://github.com/ssbb
+    - name: kot149
+      url-base: https://github.com/kot149
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -13,5 +19,25 @@ manifest:
       remote: prospector
       revision: main
       path: modules/prospector-zmk-module
+      # Input processors for absolute to relative coordinate conversion
+    - name: zmk-input-processors
+      remote: halfdane
+      revision: main
+      path: modules/zmk-input-processors
+    # Input gestures for tap-to-click and trackpad gestures
+    - name: zmk-input-gestures
+      remote: halfdane
+      revision: main
+      path: modules/zmk-input-gestures
+    # Listeners for layer-triggered events
+    - name: zmk-listeners
+      remote: ssbb
+      revision: v1
+      path: modules/zmk-listeners
+    # Mouse gesture recognition for touch gestures
+    - name: zmk-mouse-gesture
+      remote: kot149
+      revision: v1
+      path: modules/zmk-mouse-gesture
   self:
     path: config
