@@ -3,7 +3,7 @@ manifest:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
     - name: prospector
-      url-base: https://github.com/FREAKonXBOX
+      url-base: https://github.com/t-ogura
     - name: halfdane
       url-base: https://github.com/halfdane
     - name: ssbb
@@ -17,7 +17,7 @@ manifest:
       import: app/west.yml
     - name: prospector-zmk-module
       remote: prospector
-      revision: main
+      revision: v1.1.2-dev-trackpad
       path: modules/prospector-zmk-module
       # Input processors for absolute to relative coordinate conversion
     - name: zmk-input-processors
