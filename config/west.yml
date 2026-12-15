@@ -4,7 +4,7 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: prospector
       url-base: https://github.com/FREAKonXBOX
-      - name: halfdane
+    - name: halfdane
       url-base: https://github.com/halfdane
     - name: ssbb
       url-base: https://github.com/ssbb
