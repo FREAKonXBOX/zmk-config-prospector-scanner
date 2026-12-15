@@ -4,7 +4,6 @@ include:
   - board: xiao_ble/nrf52840/zmk
     shield: prospector_scanner
     artifact-name: prospector_scanner
-
   # Settings reset utility
   - board: xiao_ble/nrf52840/zmk
     shield: settings_reset
